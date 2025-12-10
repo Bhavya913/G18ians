@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        display:flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        background-color: bisque;
+        border:2px solid black
+        
+    }
+    .container div{
+        height:100px;
+        width: 100px;
+        background-color: aqua;
+        justify-content: center;
+        border: 2px solid black;
+        margin:10px;
+
+
+    }
+    @media (max-width:600px){
+        .container{
+            flex-direction: column-reverse;
+        }
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div>item 1</div>
+        <div >item 2</div>
+        <div  >item 3</div>
+        <div  >item 4</div>
+        <div >item 5</div>
+        <div >item 6</div>
+        <div >item 7</div>
+        <div >item 8</div>
+        <div >item 9</div>
+        <div >item 10</div>
+        
+
+    </div>
+</body>
+</html>

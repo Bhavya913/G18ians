@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+  background-color: #f2f2f2;
+}
+.circle{
+  width: 150px;
+  height:150px;
+  background-color: royalblue;
+  margin:0 auto;
+  border-radius: 50%;
+  margin:0 auto;
+
+  animation-name: moveAndChange;
+  animation-duration: 4s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 5ms;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+
+}
+@keyframes moveAndChange{
+  0%{
+    transform:translateY(0);
+    background-color: tomato;
+
+  }
+  50%{
+    transform:translateY(-150px);
+    background-color: tomato;
+
+
+  }
+  100%{
+    transform: translateY(0);
+    background-color: gold;
+
+  }
+}
+
+</style>
+<body>
+  <h2>
+    CSS Animation Example
+  </h2>
+  <p>
+    Have a nice Day
+  </p>
+  
+  
+  <div class="circle"></div>
+</body>
+</html>
+
